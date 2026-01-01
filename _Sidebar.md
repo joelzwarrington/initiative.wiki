@@ -4,7 +4,6 @@
 
 - [Home](Home)
 - [Installation](Installation)
-- [Quick start](Quick-Start)
 
 ### Reference
 
